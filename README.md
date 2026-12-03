@@ -1,16 +1,50 @@
-## Hi there 👋
+# DAXOLEN
 
-<!--
-**daxolen-ai/daxolen-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Development | Telegram Bots | AI Agents | Business Automation
 
-Here are some ideas to get you started:
+Building practical software solutions that help businesses automate workflows, manage operations, and improve efficiency.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About
+
+DAXOLEN is an independent software development brand focused on building useful, reliable, and business-oriented software solutions.
+
+My current focus areas include:
+
+- **Python Development** — Desktop applications and custom software
+- **Telegram Bot Development** — Ordering systems, management bots, and automation
+- **AI Agents** — Exploring and developing AI-powered automation solutions
+- **Business Automation** — Streamlining repetitive tasks and business workflows
+- **Database Management** — SQLite-based data storage and management
+- **Excel Reporting** — Automated reports and data exports
+
+## Featured Project
+
+### DAXOLEN OrderBot
+
+A bilingual Telegram ordering and management system.
+
+- Persian and English support
+- Interactive product catalog
+- Customer order management
+- Admin panel
+- Sales reports and Excel exports
+- SQLite database
+
+[View Project Repository](https://github.com/daxolen-ai/DAXOLEN-OrderBot)
+
+[Try Telegram Demo](https://t.me/DaxolenOrderBot)
+
+## Technologies
+
+`Python` `SQLite` `Tkinter` `OpenPyXL` `Git` `GitHub` `python-telegram-bot`
+
+## Contact
+
+- **GitHub:** [@daxolen-ai](https://github.com/daxolen-ai)
+- **Instagram:** [@daxolen.ai](https://instagram.com/daxolen.ai)
+
+---
+
+*DAXOLEN — Building Software. Automating Business.*
